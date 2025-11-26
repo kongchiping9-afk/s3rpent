@@ -1,7 +1,5 @@
 # s3rpent
-==============================
      Fake iOS Downgrade
-==============================
 -this is a fake iOS downgrade
 -this WILL NOT do anything to your device
 -almost all of this was made with AI
